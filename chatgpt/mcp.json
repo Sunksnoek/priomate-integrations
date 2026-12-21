@@ -10,6 +10,7 @@
             "type": "oauth",
             "authorizationUrl": "https://clerk.priomate.com/oauth/authorize",
             "tokenUrl": "https://clerk.priomate.com/oauth/token",
+            "resource": "https://mcp.priomate.com/mcp",
             "client": { "mode": "cimd" }
           }
         }
