@@ -52,43 +52,31 @@
             {
               "description": "Overview of overdue and open tasks",
               "prompt": "Which of my tasks are overdue?",
-              "tools_triggered": [
-                "tasks_overview"
-              ],
+              "tools_triggered": "tasks_overview",
               "expected_behavior": "Calls tasks_overview and lists the overdue tasks (for example Pay office rent, Review marketing budget, Quarterly report). Makes no changes."
             },
             {
               "description": "Search for a task by keyword",
               "prompt": "Find my tasks about the quarterly report.",
-              "tools_triggered": [
-                "tasks_search"
-              ],
+              "tools_triggered": "tasks_search",
               "expected_behavior": "Calls tasks_search with the keyword and lists the matching tasks with title, due date and status. If nothing matches, says so."
             },
             {
               "description": "Create a task after confirmation",
               "prompt": "Create a task 'Prepare tax documents' due next Friday.",
-              "tools_triggered": [
-                "tasks_create"
-              ],
+              "tools_triggered": "tasks_create",
               "expected_behavior": "Confirms title and due date with the user, then calls tasks_create and reports the created task. The task appears in Priomate."
             },
             {
               "description": "Mark a task as done",
               "prompt": "Mark my task 'Pay office rent' as done.",
-              "tools_triggered": [
-                "tasks_search",
-                "tasks_set_done"
-              ],
+              "tools_triggered": "tasks_search, tasks_set_done",
               "expected_behavior": "Finds 'Pay office rent' with tasks_search, asks for confirmation, then calls tasks_set_done and confirms the task is now completed."
             },
             {
               "description": "Tracked time and team projects",
               "prompt": "On which tasks did I track the most time, and which team projects do I have?",
-              "tools_triggered": [
-                "time_totals",
-                "projects_list"
-              ],
+              "tools_triggered": "time_totals, projects_list",
               "expected_behavior": "Calls time_totals and projects_list and answers with the tasks that have the most tracked time and the list of team projects (for example Website Relaunch and Kundenportal). Makes no changes."
             }
           ],
