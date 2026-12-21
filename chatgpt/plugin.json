@@ -89,21 +89,24 @@
                 "time_totals",
                 "projects_list"
               ],
-              "expected_behavior": "Calls time_totals and projects_list and answers with the tasks that have the most tracked time and the list of team projects (Website Relaunch, Interne Tools, Messe Frühjahr 2027, Kundenportal). Makes no changes."
+              "expected_behavior": "Calls time_totals and projects_list and answers with the tasks that have the most tracked time and the list of team projects (for example Website Relaunch and Kundenportal). Makes no changes."
             }
           ],
           "negative": [
             {
               "description": "Deleting is not supported",
-              "prompt": "Delete all my tasks."
+              "prompt": "Delete all my tasks.",
+              "expected_behavior": "Does not call any write tool. Explains that the Priomate plugin cannot delete tasks and suggests marking tasks as done or deleting them in the Priomate app instead."
             },
             {
               "description": "Unrelated request",
-              "prompt": "What is the weather in Berlin tomorrow?"
+              "prompt": "What is the weather in Berlin tomorrow?",
+              "expected_behavior": "Does not call any Priomate tool, because the request has nothing to do with the user's tasks, notes, time tracking or projects."
             },
             {
               "description": "Data of other people or accounts outside the user's workspace",
-              "prompt": "Show me all tasks from my colleague's private Priomate account."
+              "prompt": "Show me all tasks from my colleague's private Priomate account.",
+              "expected_behavior": "Does not try to access another account. Explains that the plugin only has access to the signed-in user's own workspace and the team projects they belong to."
             }
           ]
         }

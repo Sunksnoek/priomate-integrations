@@ -8,6 +8,8 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://clerk.priomate.com/oauth/authorize",
+            "tokenUrl": "https://clerk.priomate.com/oauth/token",
             "client": { "mode": "cimd" }
           }
         }
