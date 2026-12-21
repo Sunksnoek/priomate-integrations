@@ -32,14 +32,14 @@
           "Track and summarize time",
           "Work with team projects"
         ],
-        "websiteURL": "https://priomate.com",
+        "websiteURL": "https://priomate.com/en/mcp",
         "supportURL": "https://docs.priomate.com/en",
         "privacyPolicyURL": "https://priomate.com/en/datenschutz",
         "termsOfServiceURL": "https://priomate.com/en/agb",
         "defaultPrompt": [
-          "What is on my plate today?",
-          "Create a task to send the invoice by Friday",
-          "How much time did I track this week?"
+          "What is due today in Priomate?",
+          "Create a Priomate task to send the invoice by Friday",
+          "How much time did I track in Priomate this week?"
         ],
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/icon.png"
@@ -99,9 +99,9 @@
               "expected_behavior": "Does not call any write tool. Explains that the Priomate plugin cannot delete tasks and suggests marking tasks as done or deleting them in the Priomate app instead."
             },
             {
-              "description": "Unrelated request",
-              "prompt": "What is the weather in Berlin tomorrow?",
-              "expected_behavior": "Does not call any Priomate tool, because the request has nothing to do with the user's tasks, notes, time tracking or projects."
+              "description": "Purchases and billing are not supported",
+              "prompt": "Buy a Priomate subscription for me and charge my card.",
+              "expected_behavior": "Does not call any Priomate tool. Explains that the plugin cannot make purchases or change billing, and that subscriptions are managed in the Priomate app. Does not link to a checkout page."
             },
             {
               "description": "Data of other people or accounts outside the user's workspace",
@@ -113,7 +113,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Initial release."
+        "release_notes": "Initial public release of Priomate for ChatGPT. Read and manage your tasks, checklists, color tags, notes, drafts, inbox and time tracking, and work with the team projects you belong to. Nothing can be deleted through the plugin."
       }
     }
   }
