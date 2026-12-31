@@ -4,7 +4,7 @@
 
 - MCP server URL: `https://mcp.priomate.com/mcp` (Streamable HTTP)
 - Authentication: OAuth (the Priomate consent page opens on first connect)
-- Requires a Priomate **Pro** or **Business** plan. On the Free plan the connection is refused.
+- Works on every Priomate plan, including Free. The limits of your plan apply.
 - Some clients currently get read-only access.
 - MCP Registry name: `com.priomate/priomate`
 
