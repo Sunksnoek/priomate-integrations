@@ -4,7 +4,7 @@ Priomate is a task manager for individuals and teams. This plugin connects Antig
 
 ## Requirements
 
-- A Priomate account on the **Pro**, **Pro Student** or **Business** plan. On the Free plan, sign-in works, but every request is declined.
+- A Priomate account. Every plan includes this connection, also Free; the limits of your plan apply.
 - On first use, Antigravity opens the browser. Sign in to Priomate and click **Allow** on the consent page.
 - Antigravity currently gets **read-only** access. Nothing can be deleted.
 
